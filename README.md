@@ -216,5 +216,4 @@ koia/
 
 ## Licença
 
-Ainda não foi definida uma licença de redistribuição. Consulte o autor
-antes de redistribuir o projeto.
+O Koia é distribuído sob a [licença MIT](LICENSE).
